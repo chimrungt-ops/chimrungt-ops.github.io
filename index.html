@@ -3,62 +3,203 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Vệ Tinh Nhân Tạo - Công Nghệ & Ứng Dụng Hiện Đại | Tìm Hiểu Vệ Tinh</title>
-    <meta name="description" content="Tìm hiểu chi tiết về vệ tinh nhân tạo, công nghệ vệ tinh, ứng dụng trong truyền thông, dự báo thời tiết, định vị GPS và nhiều lĩnh vực khác.">
-    <meta name="keywords" content="vệ tinh, satellite, vệ tinh nhân tạo, công nghệ vệ tinh, GPS, truyền thông vệ tinh, dự báo thời tiết">
+    <title>Vệ Tinh Nhân Tạo - Công Nghệ Vệ Tinh Hiện Đại</title>
+    <meta name="description" content="Tìm hiểu về vệ tinh nhân tạo, công nghệ vệ tinh, ứng dụng GPS, dự báo thời tiết, truyền thông vệ tinh.">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
-        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; padding: 20px; }
-        .container { max-width: 900px; margin: 0 auto; background: white; border-radius: 10px; box-shadow: 0 10px 40px rgba(0,0,0,0.3); overflow: hidden; }
-        header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 40px 20px; text-align: center; }
-        h1 { font-size: 2.5em; margin-bottom: 10px; }
-        h2 { color: #667eea; margin-top: 30px; margin-bottom: 15px; font-size: 1.8em; border-bottom: 2px solid #667eea; padding-bottom: 10px; }
-        main { padding: 40px; }
-        p { margin-bottom: 15px; line-height: 1.8; }
-        .features { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; margin: 30px 0; }
-        .feature-card { background: #f8f9ff; padding: 20px; border-radius: 8px; border-left: 4px solid #667eea; }
-        .btn { display: inline-block; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; padding: 12px 30px; border-radius: 5px; text-decoration: none; font-weight: bold; margin: 10px 5px; border: none; cursor: pointer; }
-        footer { background: #333; color: white; text-align: center; padding: 20px; }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            line-height: 1.6;
+            background: linear-gradient(135deg, #0f1419 0%, #1a2332 100%);
+            color: #fff;
+            min-height: 100vh;
+        }
+        
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+        
+        header {
+            padding: 20px 0;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border-bottom: 1px solid rgba(255, 193, 7, 0.3);
+        }
+        
+        .logo {
+            font-size: 1.8em;
+            font-weight: bold;
+            color: #ffc107;
+        }
+        
+        .header-btn {
+            background: #ffc107;
+            color: #0f1419;
+            padding: 10px 20px;
+            border-radius: 25px;
+            border: none;
+            font-weight: bold;
+            cursor: pointer;
+            font-size: 0.95em;
+        }
+        
+        .hero {
+            padding: 80px 0;
+            text-align: center;
+        }
+        
+        .badge {
+            display: inline-block;
+            border: 1px solid #ffc107;
+            color: #ffc107;
+            padding: 8px 20px;
+            border-radius: 25px;
+            margin-bottom: 20px;
+            font-size: 0.85em;
+            font-weight: bold;
+        }
+        
+        .hero h1 {
+            font-size: 3em;
+            font-weight: 900;
+            margin: 20px 0;
+            line-height: 1.2;
+            color: #fff;
+        }
+        
+        .hero h1 .highlight {
+            color: #ffc107;
+        }
+        
+        .hero p {
+            font-size: 1.1em;
+            color: #b0bec5;
+            margin: 20px 0 40px;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        
+        .cta-buttons {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        
+        .btn {
+            padding: 12px 30px;
+            border: none;
+            border-radius: 25px;
+            font-size: 1em;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.3s, opacity 0.3s;
+        }
+        
+        .btn-primary {
+            background: #ffc107;
+            color: #0f1419;
+        }
+        
+        .btn-primary:hover {
+            transform: scale(1.05);
+        }
+        
+        .btn-secondary {
+            background: transparent;
+            color: #ffc107;
+            border: 2px solid #ffc107;
+        }
+        
+        .btn-secondary:hover {
+            background: rgba(255, 193, 7, 0.1);
+        }
+        
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 60px;
+            padding-top: 60px;
+            border-top: 1px solid rgba(255, 193, 7, 0.3);
+        }
+        
+        .feature {
+            text-align: center;
+            padding: 20px;
+        }
+        
+        .feature h3 {
+            color: #ffc107;
+            margin-bottom: 10px;
+        }
+        
+        .feature p {
+            color: #b0bec5;
+            font-size: 0.95em;
+        }
+        
+        footer {
+            margin-top: 100px;
+            padding: 40px 0;
+            border-top: 1px solid rgba(255, 193, 7, 0.3);
+            text-align: center;
+            color: #90a4ae;
+        }
+        
+        @media (max-width: 768px) {
+            .hero h1 { font-size: 2em; }
+            header { flex-direction: column; gap: 15px; }
+            .cta-buttons { flex-direction: column; }
+            .btn { width: 100%; }
+        }
     </style>
 </head>
 <body>
-    <div class="container">
-        <header>
-            <h1>🛰️ Vệ Tinh Nhân Tạo</h1>
-            <p>Khám phá Công Nghệ & Ứng Dụng Hiện Đại</p>
-        </header>
+    <header class="container">
+        <div class="logo">🛰️ SATELLITE</div>
+        <button class="header-btn">Liên hệ</button>
+    </header>
+    
+    <section class="hero container">
+        <div class="badge">CÔNG NGHỆ VỆ TINH · HIỆN ĐẠI</div>
         
-        <main>
-            <h2>Vệ Tinh Nhân Tạo là gì?</h2>
-            <p>Vệ tinh nhân tạo là những chiếc máy được phóng vào quỹ đạo xung quanh Trái Đất. Chúng hoạt động như những "mắt nhân tạo" nhìn xuống từ không gian, cung cấp thông tin quý giá cho nhiều lĩnh vực trong cuộc sống con người. Từ dự báo thời tiết đến truyền thông, vệ tinh đã trở thành một phần không thể thiếu của thế giới hiện đại.</p>
-            
-            <h2>Các Ứng Dụng Chính</h2>
-            <div class="features">
-                <div class="feature-card">
-                    <h3>📡 Truyền Thông</h3>
-                    <p>Vệ tinh cung cấp dịch vụ truyền hình, radio, và internet tốc độ cao.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>🌍 Định Vị GPS</h3>
-                    <p>Hệ thống GPS dựa trên mạng lưới vệ tinh cho phép xác định vị trí chính xác.</p>
-                </div>
-                <div class="feature-card">
-                    <h3>☁️ Dự Báo Thời Tiết</h3>
-                    <p>Vệ tinh khí tượng theo dõi các hệ thống thời tiết và cung cấp dự báo chính xác.</p>
-                </div>
+        <h1>Vệ Tinh Nhân Tạo<br><span class="highlight">Công Nghệ Tương Lai</span></h1>
+        
+        <p>Khám phá công nghệ vệ tinh tiên tiến, ứng dụng GPS, dự báo thời tiết, và truyền thông vệ tinh hiện đại.</p>
+        
+        <div class="cta-buttons">
+            <button class="btn btn-primary">Khám phá ngay</button>
+            <button class="btn btn-secondary">Tìm hiểu thêm</button>
+        </div>
+        
+        <div class="features">
+            <div class="feature">
+                <h3>📡 Truyền Thông</h3>
+                <p>Internet & TV vệ tinh tốc độ cao</p>
             </div>
-            
-            <h2>Tương Lai Công Nghệ Vệ Tinh</h2>
-            <p>Trong những năm tới, internet vệ tinh sẽ cung cấp kết nối toàn cầu, vệ tinh nano sẽ giảm chi phí phóng. Vệ tinh sẽ trở thành một phần của cuộc sống hàng ngày của mọi người.</p>
-            
-            <p style="text-align: center; margin-top: 40px;">
-                <button class="btn" onclick="alert('Liên hệ sẽ được cập nhật')">📧 Liên Hệ Chúng Tôi</button>
-            </p>
-        </main>
-        
-        <footer>
-            <p>&copy; 2026 Vệ Tinh Nhân Tạo - Tất cả quyền được bảo lưu</p>
-        </footer>
-    </div>
+            <div class="feature">
+                <h3>🌍 Định Vị GPS</h3>
+                <p>Xác định vị trí chính xác</p>
+            </div>
+            <div class="feature">
+                <h3>☁️ Dự Báo Thời Tiết</h3>
+                <p>Thông tin thời tiết chi tiết</p>
+            </div>
+            <div class="feature">
+                <h3>🔭 Nghiên Cứu</h3>
+                <p>Khoa học & khám phá vũ trụ</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer class="container">
+        <p>&copy; 2026 Vệ Tinh Nhân Tạo - Công Nghệ Hiện Đại</p>
+    </footer>
 </body>
 </html>
